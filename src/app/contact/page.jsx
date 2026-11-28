@@ -10,7 +10,7 @@ export default function Contact() {
     <div
       className="flex flex-1 justify-center items-center min-h-screen bg-cover bg-center bg-no-repeat p-6"
       style={{
-        backgroundImage: `url('https://images.unsplash.com/photo-1555231955-348aa2312e19?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')`,
+        backgroundImage: `url('https://images.unsplash.com/photo-1589307004173-3c95204d00ee?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fnpm')`,
       }}
     >
       <div className="flex flex-col items-center text-center bg-white/85 text-pink-600 backdrop-blur-md p-10 rounded-3xl shadow-2xl border-4 border-pink-200 max-w-md w-full">

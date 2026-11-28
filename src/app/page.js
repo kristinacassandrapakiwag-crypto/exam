@@ -5,7 +5,7 @@ export default function Home() {
     <div
       className="flex flex-col justify-center items-center bg-cover bg-center bg-no-repeat text-pink-600 p-6 min-h-screen"
       style={{
-        backgroundImage: `url('https://images.unsplash.com/photo-1555231955-348aa2312e19?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')`,
+        backgroundImage: `url('https://images.unsplash.com/photo-1589307004173-3c95204d00ee?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')`,
       }}
     >
       <div className="flex flex-col items-center text-center bg-white/85 backdrop-blur-md p-10 rounded-3xl shadow-2xl border-4 border-pink-200 max-w-md w-full">
@@ -20,7 +20,7 @@ export default function Home() {
         <MyMotto />
 
         <p className="mt-4 text-sm text-pink-500 font-medium">
-          🌸 This is My First NextJS Project 🌸
+           This is My First NextJS Project 
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 mt-7 w-full">
